@@ -56,3 +56,5 @@ _Example (creating a [RasterCollection](https://pro.arcgis.com/en/pro-app/latest
                                       "Spatial Reference":"proj:epsg",
                                       "Extent": "bbox"
                                     })`
+
+A number of Python notebook workflows are also available under `C:\Notebooks`
