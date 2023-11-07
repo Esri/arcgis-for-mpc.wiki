@@ -57,4 +57,4 @@ _Example (creating a [RasterCollection](https://pro.arcgis.com/en/pro-app/latest
                                       "Extent": "bbox"
                                     })`
 
-A number of Python notebook workflows are also available under `C:\Notebooks`
+A number of Python notebook workflows are also available under `C:\AMPC_Resources\Notebook_Examples`
