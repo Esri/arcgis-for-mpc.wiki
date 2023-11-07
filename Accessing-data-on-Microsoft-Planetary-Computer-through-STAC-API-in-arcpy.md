@@ -32,11 +32,11 @@ _Example:_
 <br>
 `from arcpy import AIO`
 <br>
-`a = AIO(r'C:\acsFiles\esrims_pc_landsat-c2.acs')`
+`a = AIO(r'C:\AMPC_Resources\ACS_Files\esrims_pc_landsat-c2.acs')`
 
 _Example (creating a [RasterCollection](https://pro.arcgis.com/en/pro-app/latest/arcpy/image-analyst/rastercollection-class.htm) of Landsat-9 images covering the big Island of Hawaii in 2022):_
 <br>
-`a = AIO(r'C:\acsFiles\esrims_pc_landsat-c2.acs')`
+`a = AIO(r'C:\AMPC_Resources\ACS_Files\esrims_pc_landsat-c2.acs')`
 <br>
 `query = {
     "collections": ["landsat-c2-l2"],
