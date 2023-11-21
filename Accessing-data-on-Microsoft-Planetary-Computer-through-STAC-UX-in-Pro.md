@@ -7,4 +7,4 @@ Starting in ArcGIS Pro 3.2, we have implemented STAC UI/UX that utilizes these A
 
 For instructions on how to create your own STAC connections, please refer to this [page](https://prodev.arcgis.com/en/pro-app/latest/help/data/imagery/introduction-to-stac.htm).
 
-Only raster datasets are supported from STAC as of ArcGIS Pro 3.2
+Only raster datasets are supported from STAC as of ArcGIS Pro 3.2.
