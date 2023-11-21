@@ -6,3 +6,5 @@ Starting in ArcGIS Pro 3.2, we have implemented STAC UI/UX that utilizes these A
 **We also provide a pre-configured STAC connection file** `C:\AMPC_Resources\MPC_STAC_Connection.astac` **that allows you to start working with [supported collections](https://prodev.arcgis.com/en/pro-app/latest/help/data/imagery/supported-stac-collections.htm) directly.**
 
 For instructions on how to create your own STAC connections, please refer to this [page](https://prodev.arcgis.com/en/pro-app/latest/help/data/imagery/introduction-to-stac.htm).
+
+Only raster datasets are supported from STAC as of ArcGIS Pro 3.2
