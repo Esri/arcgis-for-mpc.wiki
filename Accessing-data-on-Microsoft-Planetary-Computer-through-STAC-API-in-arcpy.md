@@ -26,17 +26,17 @@ _Example (creating a Raster of a single [NAIP](https://planetarycomputer.microso
 <br>
 `raster = Raster.fromSTACItem(stac_item="https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2609719_se_14_060_20201217")`
 
-If the collection requires a token to access (e.g. landsat-c2-l2), you need to create an [AIO](https://prodev.arcgis.com/en/pro-app/latest/arcpy/classes/aio-object.htm) object referencing the Cloud Storage Connection file located on `C:\acsFiles` before performing any search operation.
+If the collection requires a token to access (e.g. landsat-c2-l2), you need to create an [AIO](https://prodev.arcgis.com/en/pro-app/latest/arcpy/classes/aio-object.htm) object referencing the Cloud Storage Connection file located on `C:\AMPC_Resources\ACS_Files` before performing any search operation.
 <br>
 _Example:_
 <br>
 `from arcpy import AIO`
 <br>
-`a = AIO(r'C:\AMPC_Resources\ACS_Files\esrims_pc_landsat-c2.acs')`
+`a = AIO(r'C:\AMPC_Resources\ACS_Files\esrims_pc_landsat-c2-l2.acs')`
 
 _Example (creating a [RasterCollection](https://pro.arcgis.com/en/pro-app/latest/arcpy/image-analyst/rastercollection-class.htm) of Landsat-9 images covering the big Island of Hawaii in 2022):_
 <br>
-`a = AIO(r'C:\AMPC_Resources\ACS_Files\esrims_pc_landsat-c2.acs')`
+`a = AIO(r'C:\AMPC_Resources\ACS_Files\esrims_pc_landsat-c2-l2.acs')`
 <br>
 `query = {
     "collections": ["landsat-c2-l2"],
